@@ -1,0 +1,11 @@
+{
+  "type": "ccpoc:layer",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "ccpoc:middle",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "ccpoc:middle"
+    }
+  }
+}
