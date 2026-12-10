@@ -1,17 +1,23 @@
 # High Priority ==================================================================================
 
 ## Aether
-- explore ruins mods
-- Disable Aether tips
 - Remove clouds from the Aether.
 - add shield expansion aether support
 - figure out resource to upgrade nether ruby armor
+- make sure aether ore gems drop rough variants
 
 ## Skylands
-- Disable rewards dispensers or prevent them from crashing upon use. (I think the cause is the way we hard code disabled advancements)
+- change reward dispeners?
+- figure out how infusing works
+- Replace each biomes boss in desert skylands with new boss, check his loot table
+- replace default sky automaton mobs for each sky island (mob spawns use spawners so we can replace them with reliable replacer with a mob of our choice)
+- Replace ice blobs with Ice Slimes?
+- Find more uses for celstium? (new ore that only generates in the SkyLands)
+- Find another use for float grapes?
 
 ## Overworld
 - Add ores to overworld (above netherite requiring high tier pickaxe?)
++ increase height for Aether
 
 ## Delver's Beginning
 
@@ -19,7 +25,7 @@
 - fix void blossom structure, void blossom spawns 1 block too high!
 
 ## Infernal Crossing
-- ore generation broke fix?
+- remove emerald ore
 
 ## The Nether
 - look into mods
@@ -102,6 +108,7 @@
 ## Ice Layer
 - add frostmaw as boss
 - add tube/spaghetti caves
+- use quark permafrost block
 
 # TBD ============================================================================================
 
