@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "primordialcaverns:cavern_heart",
+    "primordialcaverns:volcanic_heart",
+    "primordialcaverns:river"
+  ]
+}

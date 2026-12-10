@@ -1,0 +1,6 @@
+{
+  "type": "alexscaves:volcano",
+  "biomes": "primordialcaverns:volcanic_heart",
+  "step": "underground_structures",
+  "spawn_overrides": {}
+}

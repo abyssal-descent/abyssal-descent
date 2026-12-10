@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:max",
+    "argument1": {
+      "type": "minecraft:max",
+      "argument1": "primordialcaverns:floor",
+      "argument2": "primordialcaverns:roof"
+    },
+    "argument2": "primordialcaverns:cliffs"
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": 8.0,
+    "argument2": "primordialcaverns:roughness"
+  }
+}

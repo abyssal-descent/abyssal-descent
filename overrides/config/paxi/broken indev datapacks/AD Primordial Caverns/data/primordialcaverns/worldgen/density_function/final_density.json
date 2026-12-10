@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:max",
+  "argument1": "primordialcaverns:river_bed",
+  "argument2": {
+    "type": "minecraft:min",
+    "argument1": "primordialcaverns:terrain",
+    "argument2": "primordialcaverns:river_clearance"
+  }
+}

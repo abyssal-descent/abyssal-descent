@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "primordialcaverns:volcano",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 91290417,
+    "spacing": 12,
+    "separation": 5
+  }
+}

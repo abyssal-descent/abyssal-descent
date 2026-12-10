@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:min",
+  "argument1": {
+    "type": "minecraft:min",
+    "argument1": {
+      "type": "minecraft:abs",
+      "argument": "primordialcaverns:river_a"
+    },
+    "argument2": {
+      "type": "minecraft:abs",
+      "argument": "primordialcaverns:river_b"
+    }
+  },
+  "argument2": {
+    "type": "minecraft:abs",
+    "argument": "primordialcaverns:river_c"
+  }
+}

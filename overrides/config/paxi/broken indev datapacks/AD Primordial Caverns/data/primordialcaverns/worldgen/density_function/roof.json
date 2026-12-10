@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": "primordialcaverns:y",
+    "argument2": -80.0
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": 40.0,
+    "argument2": "primordialcaverns:ceiling"
+  }
+}
