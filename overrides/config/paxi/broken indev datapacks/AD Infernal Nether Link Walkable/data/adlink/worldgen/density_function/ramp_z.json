@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:cache_2d",
+  "argument": {
+    "type": "minecraft:noise",
+    "noise": "adlink:ramp_z",
+    "xz_scale": 1,
+    "y_scale": 0
+  }
+}

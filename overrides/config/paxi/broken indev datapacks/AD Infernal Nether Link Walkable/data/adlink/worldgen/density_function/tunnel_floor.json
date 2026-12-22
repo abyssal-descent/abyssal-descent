@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:cache_2d",
+  "argument": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": 150.0,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 150.0,
+        "argument2": "adlink:ramp_x"
+      }
+    },
+    "min": 40.0,
+    "max": 236.0
+  }
+}

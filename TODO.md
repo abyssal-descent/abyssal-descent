@@ -20,6 +20,13 @@
 + increase height for Aether
 
 ## Delver's Beginning
++ Mushroom/Mycelium Biome (Next to Lichen Biome)
++ Finish Meadow Biome
++ Shale to Lichen Biome as default stone type
++ Remove giant dungeons replace with other Dungeons
++ No pink salt in structures?
++ River in Ancient Delta
+
 
 ## The Undergarden
 - fix void blossom structure, void blossom spawns 1 block too high!
