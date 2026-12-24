@@ -75,15 +75,6 @@
       "galosphere:sterling_leggings",
       "galosphere:sterling_horse_armor",
 
-      "luminousworld:decorativeswordiron",
-      "luminousworld:decorativeswordgold_1",
-      "luminousworld:decorative_pickaxe_iron_1",
-      "luminousworld:decorativesworddiamond_1",
-      "luminousworld:decorativeswordnetherite_1",
-      "luminousworld:decorative_pickaxe_gold_1",
-      "luminousworld:decorative_pickaxe_diamond_1",
-      "luminousworld:decorative_pickaxe_netherite_1",
-
       "organics:venomite_ore",
       "organics:venomite_ingot",
       "organics:venomite_block",
@@ -139,10 +130,5 @@
   {
     "action": "remove",
     "pattern": "/infinite_abyss:.*shovel/"
-  },
-
-  {
-    "action": "remove",
-    "pattern": "/luminousworld:.*hammer/"
   }
 ]

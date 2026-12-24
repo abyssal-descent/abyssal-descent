@@ -129,20 +129,7 @@
     "minecraft:stone_pickaxe",
     "minecraft:stone_axe",
     "minecraft:stone_shovel",
-    "minecraft:stone_hoe",
-
-    // Luminous decorative tools
-    "!luminousworld:.*hammer",
-    "luminousworld:decorativeswordiron",
-    "luminousworld:decorativeswordgold_1",
-    "luminousworld:decorative_pickaxe_iron_1",
-    "luminousworld:decorativeswordgold_1",
-    "luminousworld:decorativesworddiamond_1",
-    "luminousworld:decorativeswordnetherite_1",
-    "luminousworld:decorative_pickaxe_iron_1",
-    "luminousworld:decorative_pickaxe_gold_1",
-    "luminousworld:decorative_pickaxe_diamond_1",
-    "luminousworld:decorative_pickaxe_netherite_1"
+    "minecraft:stone_hoe"
   ],
   // -----------------------------------------------------------
   "blacklisted_nbt": [],
