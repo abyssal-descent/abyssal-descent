@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:cache_2d",
-  "argument": {
-    "type": "minecraft:noise",
-    "noise": "ccpoc:ramp_z",
-    "xz_scale": 1,
-    "y_scale": 0
-  }
-}
