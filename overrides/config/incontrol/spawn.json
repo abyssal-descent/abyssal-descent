@@ -1,5 +1,11 @@
 [
   {
+    "mob": "minecraft:wither_skeleton",
+    "when": "onjoin",
+    "helditem": "minecraft:iron_sword",
+    "result": "default"
+  },
+  {
     "dimension": "delverbegin:delversbeginnings",
     "minheight": 123,
     "result": "deny"
