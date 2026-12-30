@@ -70,5 +70,10 @@
   "gui.voicechat.select_speaker.title": "§fSelect Speaker",
   "gui.voicechat.voice_chat_settings.title": "§fVoice Chat Settings",
   "gui.organics.wandering_bag_gui.label_wandering_bag": "§fWandering Bag",
-  "gui.organics.wandering_bag_gui.label_inventory": "§fInventory"
+  "gui.organics.wandering_bag_gui.label_inventory": "§fInventory",
+  "menu.aether.altar": "",
+  "menu.aether.freezer": "",
+  "menu.aether.incubator": "",
+  "menu.aether.sun_altar": "",
+  "gui.flying_stuff.proto_chest_gui.label_protochest": "§fProto-Chest"
 }
