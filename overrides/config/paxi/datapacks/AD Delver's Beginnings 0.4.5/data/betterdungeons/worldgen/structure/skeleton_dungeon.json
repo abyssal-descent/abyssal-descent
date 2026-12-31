@@ -1,6 +1,6 @@
 {
   "type": "yungsapi:yung_jigsaw",
-  "biomes": "#betterdungeons:has_structure/skeleton_dungeon",
+  "biomes": "#delverbegin:is_delversbegin",
   "step": "underground_structures",
   "start_pool": "betterdungeons:skeleton_dungeon",
   "start_jigsaw_name": "betterdungeons:skeleton_dungeon_anchor",
