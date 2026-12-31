@@ -57,6 +57,9 @@
       "minecraft:stone_shovel",
       "minecraft:stone_hoe",
 
+      "minecraft:enchanted_book",
+      "minecraft:enchanting_table",
+
       "aether:holystone_sword",
       "aether:holystone_pickaxe",
       "aether:holystone_axe",
