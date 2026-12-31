@@ -44,5 +44,20 @@
   "tooltip.adhammers.netherite_hammer":        "Mines a 3x3 area; SHIFT+RMB to use on an anvil",
   "tooltip.adhammers.cloggrum_hammer":         "Mines a 3x3 area; SHIFT+RMB to use on an anvil",
   "tooltip.adhammers.froststeel_hammer":       "Mines a 3x3 area; SHIFT+RMB to use on an anvil",
-  "tooltip.adhammers.utherium_hammer":         "Mines a 3x3 area; SHIFT+RMB to use on an anvil"
+  "tooltip.adhammers.utherium_hammer":         "Mines a 3x3 area; SHIFT+RMB to use on an anvil",
+
+  "tooltip.caverns_and_chasms.sanguine_helmet":       "Uncraftable",
+  "tooltip.caverns_and_chasms.sanguine_chestplate":   "Uncraftable",
+  "tooltip.caverns_and_chasms.sanguine_leggings":     "Uncraftable",
+  "tooltip.caverns_and_chasms.sanguine_boots":        "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_helmet":      "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_chestplate":  "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_leggings":    "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_boots":       "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_sword":       "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_pickaxe":     "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_axe":         "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_shovel":      "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_hoe":         "Uncraftable",
+  "tooltip.caverns_and_chasms.necromium_horse_armor": "Uncraftable"
 }
