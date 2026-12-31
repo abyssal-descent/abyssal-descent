@@ -113,27 +113,10 @@
             {
               "condition": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:any_of",
-                "terms": [
-                  {
-                    "condition": "minecraft:location_check",
-                    "predicate": {
-                      "dimension": "flying_stuff:shrine"
-                    }
-                  },
-                  {
-                    "condition": "minecraft:location_check",
-                    "predicate": {
-                      "dimension": "flying_stuff:under_ground"
-                    }
-                  },
-                  {
-                    "condition": "minecraft:location_check",
-                    "predicate": {
-                      "dimension": "minecraft:overworld"
-                    }
-                  }
-                ]
+                "condition": "minecraft:location_check",
+                "predicate": {
+                  "dimension": "minecraft:overworld"
+                }
               }
             }
           ],
@@ -155,27 +138,10 @@
           "type": "minecraft:item",
           "conditions": [
             {
-              "condition": "minecraft:any_of",
-              "terms": [
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "dimension": "flying_stuff:shrine"
-                  }
-                },
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "dimension": "flying_stuff:under_ground"
-                  }
-                },
-                {
-                  "condition": "minecraft:location_check",
-                  "predicate": {
-                    "dimension": "minecraft:overworld"
-                  }
-                }
-              ]
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "dimension": "minecraft:overworld"
+              }
             }
           ],
           "functions": [

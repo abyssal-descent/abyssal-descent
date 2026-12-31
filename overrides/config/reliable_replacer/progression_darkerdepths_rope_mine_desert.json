@@ -1,0 +1,17 @@
+[
+  {
+    "inputs": [
+      "darkerdepths:amber_cluster"
+    ],
+    "output": "minecraft:amethyst_cluster",
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "structures": [
+      "darkerdepths:rope_mine_desert"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  }
+]
