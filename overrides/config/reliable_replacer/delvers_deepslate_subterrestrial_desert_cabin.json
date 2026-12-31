@@ -1,0 +1,364 @@
+[
+  {
+    "inputs": [
+      "minecraft:stone"
+    ],
+    "output": "minecraft:deepslate",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:cobblestone",
+      "minecraft:mossy_cobblestone"
+    ],
+    "output": "minecraft:cobbled_deepslate",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:cobblestone_stairs",
+      "minecraft:mossy_cobblestone_stairs",
+      "minecraft:stone_stairs"
+    ],
+    "output": "minecraft:cobbled_deepslate_stairs",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:cobblestone_slab",
+      "minecraft:mossy_cobblestone_slab",
+      "minecraft:stone_slab"
+    ],
+    "output": "minecraft:cobbled_deepslate_slab",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:cobblestone_wall",
+      "minecraft:mossy_cobblestone_wall"
+    ],
+    "output": "minecraft:cobbled_deepslate_wall",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:smooth_stone",
+      "minecraft:polished_andesite"
+    ],
+    "output": "minecraft:polished_deepslate",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:smooth_stone_slab",
+      "minecraft:polished_andesite_slab"
+    ],
+    "output": "minecraft:polished_deepslate_slab",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:polished_andesite_stairs"
+    ],
+    "output": "minecraft:polished_deepslate_stairs",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:stone_bricks",
+      "minecraft:mossy_stone_bricks"
+    ],
+    "output": "minecraft:deepslate_bricks",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:cracked_stone_bricks"
+    ],
+    "output": "minecraft:cracked_deepslate_bricks",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:chiseled_stone_bricks"
+    ],
+    "output": "minecraft:chiseled_deepslate",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:stone_brick_stairs",
+      "minecraft:mossy_stone_brick_stairs"
+    ],
+    "output": "minecraft:deepslate_brick_stairs",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:stone_brick_slab",
+      "minecraft:mossy_stone_brick_slab"
+    ],
+    "output": "minecraft:deepslate_brick_slab",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:stone_brick_wall",
+      "minecraft:mossy_stone_brick_wall"
+    ],
+    "output": "minecraft:deepslate_brick_wall",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:infested_stone",
+      "minecraft:infested_cobblestone",
+      "minecraft:infested_stone_bricks",
+      "minecraft:infested_mossy_stone_bricks",
+      "minecraft:infested_cracked_stone_bricks",
+      "minecraft:infested_chiseled_stone_bricks"
+    ],
+    "output": "minecraft:infested_deepslate",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:coal_ore"
+    ],
+    "output": "minecraft:deepslate_coal_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:iron_ore"
+    ],
+    "output": "minecraft:deepslate_iron_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:copper_ore"
+    ],
+    "output": "minecraft:deepslate_copper_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:gold_ore"
+    ],
+    "output": "minecraft:deepslate_gold_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:redstone_ore"
+    ],
+    "output": "minecraft:deepslate_redstone_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:emerald_ore"
+    ],
+    "output": "minecraft:deepslate_emerald_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:lapis_ore"
+    ],
+    "output": "minecraft:deepslate_lapis_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  },
+  {
+    "inputs": [
+      "minecraft:diamond_ore"
+    ],
+    "output": "minecraft:deepslate_diamond_ore",
+    "dimensions": [
+      "delverbegin:delversbeginnings"
+    ],
+    "structures": [
+      "subterrestrial:desert_cabin"
+    ],
+    "keep_states": true,
+    "retrogen": false,
+    "player_blocks": false
+  }
+]
