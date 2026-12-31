@@ -60,6 +60,18 @@
       "minecraft:enchanted_book",
       "minecraft:enchanting_table",
 
+      "caverns_and_chasms:necromium_nugget",
+      "caverns_and_chasms:necromium_block",
+      "caverns_and_chasms:sanguine_block",
+      "caverns_and_chasms:sanguine_tiles",
+      "caverns_and_chasms:sanguine_tile_slab",
+      "caverns_and_chasms:sanguine_tile_stairs",
+      "caverns_and_chasms:sanguine_tile_wall",
+      "caverns_and_chasms:fortified_sanguine_tiles",
+      "caverns_and_chasms:fortified_sanguine_tile_slab",
+      "caverns_and_chasms:fortified_sanguine_tile_stairs",
+      "caverns_and_chasms:fortified_sanguine_tile_wall",
+
       "aether:holystone_sword",
       "aether:holystone_pickaxe",
       "aether:holystone_axe",
