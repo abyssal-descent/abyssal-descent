@@ -42,8 +42,6 @@
 ## The Nether
 - look into mods
 - Cincinnicite anvil AD hammers support above iron anvil @slbsh
-- Sanguine armor is in loot tables but uncraftable.
-- better nether lapis -> drops rough lazurite
 - what should fireruby be repaired with?
 - Trade to obtain fire ruby with whom? (Skeleton Merchant)
 
@@ -65,9 +63,7 @@
 	- slab says 4, eclipse is smelly poopoo and says there should be dedicated slot types
 - some craftable, some as loot, random rare mob drop, boss drop
 - split aether charms across diff layers (maybe add another charm mod or make our own as well???)
-- Disable enchanting books from generating in loot
 - remove xp, xp bar, &c
-- remove enchant table
 - prevent tools from uhhhh generating with enchants in loot tables
 
 ## Textures
